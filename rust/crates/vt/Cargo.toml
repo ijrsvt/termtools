@@ -1,0 +1,6 @@
+[package]
+name = "vt"
+version = "0.0.1"
+edition.workspace = true
+license.workspace = true
+description = "Seed of a from-scratch terminal emulator: VT/xterm escape-sequence parser first"

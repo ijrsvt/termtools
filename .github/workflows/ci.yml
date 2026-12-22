@@ -1,0 +1,15 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: stable }
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: clippy }
+      - run: make test
+      - run: cd go && go vet ./...
+      - run: cargo clippy --manifest-path rust/Cargo.toml -- -D warnings
+      - run: make install OVERLAY_ROOT=$RUNNER_TEMP/overlay && ls $RUNNER_TEMP/overlay/bin
