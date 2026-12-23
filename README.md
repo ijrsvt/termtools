@@ -19,6 +19,7 @@ which-real -a ls  # every ls on PATH, overlay copies marked
 | `tree` | `tree`, but respects `.gitignore`, themed colors, `--icons`, `-J` JSON, natural sort. GNU flags: `-a -d -L -I -P -f -s -h -l -t -r --dirsfirst --prune --noreport` |
 | `netwatch` | live network dashboard: **is it the site, the Wi-Fi, or is the internet dead?** Checks link → router → captive portal → DNS → internet → sites and names the broken layer. `netwatch --once` for a one-shot diagnosis (exit 0/1/2) |
 | `httptime` | waterfall of one request: DNS, TCP, TLS (shows post-quantum key exchange), TTFB, download. `-n 10` for stats, `--max 0` for headers only |
+| `ptop` | process viewer, htop but cooler: per-core heat bars, CPU/mem/net history, tree (`t`), live filter (`/`), sort (`c m p n T i`), kill with confirmation (`k`/`K`). `enter` opens a security pane: parent chain, exe, code signature (Apple / Developer ID / ad-hoc / UNSIGNED / deleted-on-disk), listening ports and live connections. `sudo ptop` to see other users' sockets |
 | `which-real` | every copy of a command on PATH, overlay shadows marked |
 
 `netwatch` on a plane: it fetches headers only (no bodies) and sends a few TCP SYNs and DNS packets a second, so it barely touches a metered connection.
