@@ -1,0 +1,9 @@
+[package]
+name = "httptime"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+netprobe = { version = "0.1.0", path = "../netprobe" }
