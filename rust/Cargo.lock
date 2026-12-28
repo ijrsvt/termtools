@@ -257,6 +257,22 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 
 [[package]]
+name = "claudeterm-core"
+version = "0.1.0"
+dependencies = [
+ "libc",
+ "unicode-width",
+]
+
+[[package]]
+name = "claudeterm-replay"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "claudeterm-core",
+]
+
+[[package]]
 name = "cmake"
 version = "0.1.58"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1994,10 +2010,6 @@ name = "version_check"
 version = "0.9.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
-
-[[package]]
-name = "vt"
-version = "0.0.1"
 
 [[package]]
 name = "vtparse"

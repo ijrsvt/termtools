@@ -1,0 +1,13 @@
+[package]
+name = "claudeterm-replay"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+claudeterm-core = { version = "0.1.0", path = "../claudeterm-core" }
+
+[[bin]]
+name = "ctreplay"
+path = "src/main.rs"
